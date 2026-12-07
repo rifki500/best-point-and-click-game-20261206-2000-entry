@@ -1,5 +1,9 @@
 # Misteri Pasar Malam
 
+[![make.fun · best-point-and-click-game-20261206-2000](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/rifki500/best-point-and-click-game-20261206-2000-entry/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/rifki500/best-point-and-click-game-20261206-2000-entry/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+
 A complete, original point-and-click adventure set in an Indonesian night
 market. Laras has lost her grandmother's batik scarf in the crowd — find it
 before the market closes.
@@ -46,6 +50,6 @@ synthesized in code.
 
 ## Entry
 
-Built for the make.fun bounty `best-point-and-click-game-20261206-2000`
+Built for the [make.fun bounty `best-point-and-click-game-20261206-2000`](https://make.fun/bounty/best-point-and-click-game-20261206-2000)
 ("Make the best point and click game"). All art, names, story and sound are
 original; no assets are copied from any commercial game.
